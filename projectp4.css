@@ -1,0 +1,25 @@
+body{
+   
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background-color:white;
+}
+.h h1{
+    color:green;
+    font-family:Arial, sans-serif;
+    margin-top:15px;
+    animation:showText 1s ease-in-out;
+}
+
+@keyframes showText{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0px);
+    }
+}

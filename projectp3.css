@@ -1,0 +1,49 @@
+.h{
+    font-size: 110%;
+    border-color: purple;
+
+}
+body{
+    background-image: url("bg4.png");
+    
+}
+.h h1{
+    color:purple;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 200%;
+     animation:showText 1s ease-in-out;
+}
+@keyframes showText{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0px);
+    }
+}
+.h2{
+    border-color: black;
+    color:brown;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style:inherit;
+}
+.h3{
+    border-color: black;
+    font-style: inherit;
+}
+.h4{
+    display:inline-block;
+    width: 50%;
+    text-align: right;
+    margin-right: 35%;
+    color: black;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.h6{
+    margin-right:0.5%;
+}
+#h5{
+   background-color:green ;
+}
